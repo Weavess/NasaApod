@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nasa_blue">#0B3D91</color>
+    <color name="nasa_blue_light">#A9C3F5</color>
+    <color name="nasa_red">#D7301F</color>
+    <color name="space_black">#0A0E1A</color>
+    <color name="toolbar_subtitle">#CCDAF5</color>
+</resources>

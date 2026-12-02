@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NavigationDrawer items. Same ids as the Toolbar so BaseActivity handles both the same way. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:id="@+id/group_screens">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/title_home" />
+        <item
+            android:id="@+id/nav_search"
+            android:icon="@drawable/ic_search"
+            android:title="@string/title_search" />
+        <item
+            android:id="@+id/nav_favourites"
+            android:icon="@drawable/ic_star"
+            android:title="@string/title_favourites" />
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="@string/title_settings" />
+    </group>
+
+    <group android:id="@+id/group_help">
+        <item
+            android:id="@+id/action_help"
+            android:icon="@drawable/ic_help"
+            android:title="@string/menu_help" />
+    </group>
+</menu>

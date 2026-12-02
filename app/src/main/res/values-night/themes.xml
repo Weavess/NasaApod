@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode: a lighter blue so links and buttons stay readable on a dark background. -->
+    <style name="Base.Theme.NasaApod" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/nasa_blue_light</item>
+        <item name="colorOnPrimary">@color/space_black</item>
+        <item name="colorSecondary">@color/nasa_red</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+    </style>
+</resources>

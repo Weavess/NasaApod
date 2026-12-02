@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- No built-in ActionBar: every screen uses its own MaterialToolbar. -->
+    <style name="Base.Theme.NasaApod" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/nasa_blue</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/nasa_red</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+    </style>
+
+    <style name="Theme.NasaApod" parent="Base.Theme.NasaApod" />
+</resources>

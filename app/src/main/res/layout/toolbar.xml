@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared Toolbar. Height wraps so BaseActivity can pad it below the status bar. -->
+<com.google.android.material.appbar.MaterialToolbar xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="?attr/actionBarSize"
+    android:background="@color/nasa_blue"
+    android:elevation="4dp"
+    android:theme="@style/ThemeOverlay.Material3.Dark.ActionBar"
+    app:titleTextColor="@android:color/white"
+    app:subtitleTextColor="@color/toolbar_subtitle" />

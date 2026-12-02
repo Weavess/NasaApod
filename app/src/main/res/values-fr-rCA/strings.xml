@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Canadian French. Shown automatically when the device language is Français (Canada). -->
+<resources>
+    <string name="app_name">Image du jour de la NASA</string>
+
+    <string name="title_home">Accueil</string>
+    <string name="title_search">Recherche</string>
+    <string name="title_favourites">Favoris</string>
+    <string name="title_details">Détails</string>
+    <string name="title_settings">Paramètres</string>
+
+    <string name="version_format">Version %1$s</string>
+    <string name="open_drawer">Ouvrir le menu de navigation</string>
+    <string name="close_drawer">Fermer le menu de navigation</string>
+    <string name="menu_help">Aide</string>
+
+    <string name="help_title_format">Aide : %1$s</string>
+    <string name="ok">OK</string>
+    <string name="help_main">Bienvenue! Entrez votre nom et touchez Enregistrer le nom. L\'application s\'en souviendra la prochaine fois.\n\nTouchez Trouver une image pour chercher l\'image astronomique du jour de la NASA, ou Voir les favoris pour voir les images enregistrées.\n\nUtilisez les icônes de la barre d\'outils ou le menu (☰) pour changer d\'écran.</string>
+    <string name="help_search">1. Touchez Choisir une date et choisissez un jour depuis le 16 juin 1995.\n2. Touchez Obtenir l\'image. La barre de progression indique le téléchargement.\n3. Touchez le lien de l\'image pour l\'ouvrir dans le navigateur, ou Ouvrir l\'image HD pour la version pleine grandeur.\n4. Touchez Ajouter aux favoris pour garder l\'image sur votre appareil.\n\nL\'application se souvient de la dernière date choisie.</string>
+    <string name="help_favourites">Cette liste affiche toutes les images enregistrées, de la plus récente à la plus ancienne. La ligne du haut résume votre collection.\n\nTouchez une image pour voir ses détails.\nMaintenez une image enfoncée pour la supprimer.</string>
+    <string name="help_details">Cet écran affiche une image enregistrée avec l\'explication de la NASA.\n\nTouchez les liens pour ouvrir l\'image ou la version HD dans votre navigateur.\nTouchez Supprimer pour la retirer de vos favoris et de votre appareil.</string>
+    <string name="help_settings">La NASA limite l\'utilisation d\'une clé API partagée. Si les recherches échouent, obtenez votre propre clé gratuite sur api.nasa.gov, collez-la ici et touchez Enregistrer la clé. Laissez la case vide pour revenir à la clé par défaut.\n\nSupprimer toutes les images retire tous les favoris et leurs images de votre appareil.</string>
+
+    <string name="welcome_generic">Bienvenue, explorateur!</string>
+    <string name="welcome_named">Bon retour, %1$s!</string>
+    <string name="home_intro">Chaque jour, la NASA publie une nouvelle image de notre univers. Choisissez une date pour voir l\'image de ce jour et enregistrez vos préférées.</string>
+    <string name="name_hint">Votre nom</string>
+    <string name="save_name">Enregistrer le nom</string>
+    <string name="error_name_empty">Veuillez entrer votre nom</string>
+    <string name="name_saved">Enchanté, %1$s!</string>
+    <string name="go_search">Trouver une image</string>
+    <string name="go_favourites">Voir les favoris</string>
+    <plurals name="saved_images_count">
+        <item quantity="one">%1$d image enregistrée</item>
+        <item quantity="many">%1$d images enregistrées</item>
+        <item quantity="other">%1$d images enregistrées</item>
+    </plurals>
+
+    <string name="search_intro">Choisissez une date pour voir l\'image astronomique du jour de la NASA.</string>
+    <string name="selected_date_format">Date : %1$s</string>
+    <string name="pick_date">Choisir une date</string>
+    <string name="get_image">Obtenir l\'image</string>
+    <string name="date_format">Date : %1$s</string>
+    <string name="image_url_label">Lien de l\'image</string>
+    <string name="open_hd">Ouvrir l\'image HD</string>
+    <string name="image_description">Image astronomique de la NASA</string>
+    <string name="save_to_favourites">Ajouter aux favoris</string>
+    <string name="already_saved">Déjà dans les favoris</string>
+    <string name="saved_snackbar">Ajoutée aux favoris</string>
+    <string name="view">Voir</string>
+    <string name="retry">Réessayer</string>
+    <string name="fetch_failed">Impossible de charger l\'image : %1$s</string>
+    <string name="video_day">L\'entrée de ce jour est une vidéo. Touchez le lien pour la regarder.</string>
+
+    <string name="favourites_empty">Aucune image enregistrée.\nCherchez une date et touchez Ajouter aux favoris.</string>
+    <string name="date_range_format">du %1$s au %2$s</string>
+    <string name="delete_title">Supprimer l\'image?</string>
+    <string name="delete_confirm">« %1$s » sera retirée de vos favoris et de votre appareil.</string>
+    <string name="delete">Supprimer</string>
+    <string name="cancel">Annuler</string>
+    <string name="deleted_format">« %1$s » supprimée</string>
+    <string name="no_saved_image">Aucune image enregistrée pour ce jour (entrée vidéo)</string>
+
+    <string name="api_key_label">Clé API de la NASA</string>
+    <string name="settings_api_info">L\'application inclut une clé partagée. Si elle cesse de fonctionner, obtenez votre propre clé gratuite et entrez-la ici.</string>
+    <string name="api_key_hint">Collez votre clé API</string>
+    <string name="save_key">Enregistrer la clé</string>
+    <string name="get_key">Obtenir une clé gratuite</string>
+    <string name="api_key_saved">Clé API enregistrée</string>
+    <string name="api_key_reset">Utilisation de la clé API par défaut</string>
+    <string name="danger_zone">Données enregistrées</string>
+    <string name="clear_all">Supprimer toutes les images</string>
+    <string name="clear_all_confirm">Cette action retire tous les favoris et leurs images de votre appareil. Elle est irréversible.</string>
+    <plurals name="deleted_count">
+        <item quantity="one">%1$d image supprimée</item>
+        <item quantity="many">%1$d images supprimées</item>
+        <item quantity="other">%1$d images supprimées</item>
+    </plurals>
+
+    <string name="no_link">Aucun lien disponible</string>
+    <string name="no_browser">Aucun navigateur Web n\'est installé</string>
+</resources>

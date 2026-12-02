@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NASA Image of the Day</string>
+
+    <!-- Activity titles (kept short so they fit beside the Toolbar icons) -->
+    <string name="title_home">Home</string>
+    <string name="title_search">Search</string>
+    <string name="title_favourites">Favourites</string>
+    <string name="title_details">Details</string>
+    <string name="title_settings">Settings</string>
+
+    <!-- Navigation -->
+    <string name="version_format">Version %1$s</string>
+    <string name="open_drawer">Open navigation menu</string>
+    <string name="close_drawer">Close navigation menu</string>
+    <string name="menu_help">Help</string>
+
+    <!-- Help dialogs -->
+    <string name="help_title_format">Help: %1$s</string>
+    <string name="ok">OK</string>
+    <string name="help_main">Welcome! Type your name and tap Save name. The app will remember it next time.\n\nTap Find an image to search NASA\'s Astronomy Picture of the Day, or View favourites to see pictures you have saved.\n\nUse the icons in the toolbar or the menu (☰) to move between screens.</string>
+    <string name="help_search">1. Tap Pick date and choose any day since June 16, 1995.\n2. Tap Get image. The progress bar shows the download.\n3. Tap the image link to open it in the browser, or Open HD image for the full-size version.\n4. Tap Save to favourites to keep the picture on your device.\n\nThe app remembers the last date you picked.</string>
+    <string name="help_favourites">This list shows every picture you have saved, newest first. The line at the top summarizes your collection.\n\nTap a picture to see its details.\nPress and hold a picture to delete it.</string>
+    <string name="help_details">This screen shows a saved picture with NASA\'s explanation.\n\nTap the links to open the picture or the HD version in your browser.\nTap Delete to remove it from your favourites and your device.</string>
+    <string name="help_settings">NASA limits how often a shared API key can be used. If searches fail, get your own free key at api.nasa.gov, paste it here and tap Save key. Leave the box empty to go back to the default key.\n\nDelete all saved images removes every favourite and its picture from your device.</string>
+
+    <!-- Home -->
+    <string name="welcome_generic">Welcome, explorer!</string>
+    <string name="welcome_named">Welcome back, %1$s!</string>
+    <string name="home_intro">Every day NASA publishes a new picture of our universe. Pick any date to see that day\'s picture and save your favourites.</string>
+    <string name="name_hint">Your name</string>
+    <string name="save_name">Save name</string>
+    <string name="error_name_empty">Please enter your name</string>
+    <string name="name_saved">Nice to meet you, %1$s!</string>
+    <string name="go_search">Find an image</string>
+    <string name="go_favourites">View favourites</string>
+    <plurals name="saved_images_count">
+        <item quantity="one">%1$d image saved</item>
+        <item quantity="other">%1$d images saved</item>
+    </plurals>
+
+    <!-- Search -->
+    <string name="search_intro">Choose a date to see NASA\'s Astronomy Picture of the Day.</string>
+    <string name="selected_date_format">Date: %1$s</string>
+    <string name="pick_date">Pick date</string>
+    <string name="get_image">Get image</string>
+    <string name="date_format">Date: %1$s</string>
+    <string name="image_url_label">Image link</string>
+    <string name="open_hd">Open HD image</string>
+    <string name="image_description">NASA astronomy picture</string>
+    <string name="save_to_favourites">Save to favourites</string>
+    <string name="already_saved">Already in favourites</string>
+    <string name="saved_snackbar">Saved to favourites</string>
+    <string name="view">View</string>
+    <string name="retry">Retry</string>
+    <string name="fetch_failed">Couldn\'t load the image: %1$s</string>
+    <string name="video_day">This day\'s entry is a video. Tap the link to watch it.</string>
+
+    <!-- Favourites / details -->
+    <string name="favourites_empty">No saved images yet.\nSearch for a date and tap Save to favourites.</string>
+    <string name="date_range_format">%1$s to %2$s</string>
+    <string name="delete_title">Delete image?</string>
+    <string name="delete_confirm">\"%1$s\" will be removed from your favourites and your device.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="deleted_format">Deleted \"%1$s\"</string>
+    <string name="no_saved_image">No picture saved for this day (video entry)</string>
+
+    <!-- Settings -->
+    <string name="api_key_label">NASA API key</string>
+    <string name="settings_api_info">The app comes with a shared key. If it stops working, get your own free key and enter it here.</string>
+    <string name="api_key_hint">Paste your API key</string>
+    <string name="save_key">Save key</string>
+    <string name="get_key">Get a free key</string>
+    <string name="api_key_saved">API key saved</string>
+    <string name="api_key_reset">Using the default API key</string>
+    <string name="danger_zone">Saved data</string>
+    <string name="clear_all">Delete all saved images</string>
+    <string name="clear_all_confirm">This removes every favourite and its picture from your device. This can\'t be undone.</string>
+    <plurals name="deleted_count">
+        <item quantity="one">%1$d image deleted</item>
+        <item quantity="other">%1$d images deleted</item>
+    </plurals>
+
+    <!-- Links -->
+    <string name="no_link">No link available</string>
+    <string name="no_browser">No web browser is installed</string>
+</resources>
